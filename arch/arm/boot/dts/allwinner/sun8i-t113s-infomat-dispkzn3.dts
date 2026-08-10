@@ -72,6 +72,12 @@
 	clock-frequency = <24000000>;
 };
 
+&wdt {
+	clocks = <&dcxo>;
+	clock-names = "hosc";
+	status = "okay";
+};
+
 &ehci0 {
 	status = "okay";
 };
